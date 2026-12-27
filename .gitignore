@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build files
+build/
+dist/
+release/
+*.spec
+*.log
+
+# Security
+.env
+.env.*
+*.jks
+*.keystore
+*.key
+*.pem
+*.pfx
+*.p12
+key.properties
+
+# Personal data
+cards.json
+media/
+automatic-backups/
+*.vcf
+*.zip
+*.exe
+
+# IDE and Windows
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
