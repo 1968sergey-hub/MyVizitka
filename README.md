@@ -15,6 +15,54 @@
 - Обмен резервными копиями с Android-версией, автоматическое и ручное резервное копирование.
 - Интерфейс и справка на русском и английском языках. Без обязательной регистрации и рекламы.
 
+## Скриншоты / Screenshots
+
+### Главное окно / Main window
+
+![Главное окно MyVizitka — Main window](screenshots/01-premium.png)
+
+*Библиотека визиток, редактор контактов и предварительный просмотр. / Card library, contact editor and live preview.*
+
+### Визуальный конструктор / Visual card designer
+
+![Визуальный конструктор — Visual card designer](screenshots/05-designer.png)
+
+*Линейки, слои, размеры в миллиметрах, положение и прозрачность элементов. / Rulers, layers, millimetre-based sizing, positioning and opacity.*
+
+### Четыре стиля / Four card styles
+
+| Премиальный / Premium | Минималистичный / Minimal |
+| --- | --- |
+| [![Premium](screenshots/01-premium.png)](screenshots/01-premium.png) | [![Minimal](screenshots/02-minimal.png)](screenshots/02-minimal.png) |
+| **Деловой / Business** | **Творческий / Creative** |
+| [![Business](screenshots/03-business.png)](screenshots/03-business.png) | [![Creative](screenshots/04-creative.png)](screenshots/04-creative.png) |
+
+### Профессиональная печать / Professional printing
+
+![Профессиональная печать — Professional printing](screenshots/06-print.png)
+
+*Раскладка на листе А4, метки реза, вылеты, безопасная зона и настройки оборота. / A4 sheet layout, crop marks, bleed, safe area and duplex alignment.*
+
+### Дополнительные возможности / More features
+
+| Каталог шрифтов / Font browser | QR-код контакта / Contact QR code |
+| --- | --- |
+| [![Font browser](screenshots/09-fonts.png)](screenshots/09-fonts.png) | [![Contact QR](screenshots/11-qr.png)](screenshots/11-qr.png) |
+| **Оборотная сторона / Back side** | **Обмен с Android / Android exchange** |
+| [![Back side](screenshots/07-back-side.png)](screenshots/07-back-side.png) | [![Android exchange](screenshots/10-android-exchange.png)](screenshots/10-android-exchange.png) |
+
+### Видео и анимация / Video and animation
+
+| Золотой блик / Golden shine | Переворот / Flip |
+| --- | --- |
+| [![Golden shine animation preview](screenshots/12-animation-shine.png)](screenshots/12-animation-shine.png) | [![Flip animation preview](screenshots/13-animation-flip.png)](screenshots/13-animation-flip.png) |
+
+*Предварительный просмотр эффектов, настройка длительности и экспорт MP4 720p. / Effect preview, duration controls and 720p MP4 export.*
+
+### Английский интерфейс / English interface
+
+![English interface](screenshots/08-english.png)
+
 ## Скачать и установить
 
 Готовые сборки будут размещаться в разделе **Releases** этого репозитория.
