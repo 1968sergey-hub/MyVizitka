@@ -55,9 +55,11 @@
 
 | Золотой блик / Golden shine | Переворот / Flip |
 | --- | --- |
-| [![Golden shine animation preview](screenshots/12-animation-shine.png)](screenshots/12-animation-shine.png) | [![Flip animation preview](screenshots/13-animation-flip.png)](screenshots/13-animation-flip.png) |
+| ![Golden shine animation](screenshots/14-golden-shine.gif) | ![Flip animation](screenshots/15-flip.gif) |
 
-*Предварительный просмотр эффектов, настройка длительности и экспорт MP4 720p. / Effect preview, duration controls and 720p MP4 export.*
+*Шестисекундные циклы анимации, созданные штатным модулем MyVizitka на основе изображений визитки. / Six-second animation loops rendered with the MyVizitka animation engine from card screenshots.*
+
+[Окно анимации: золотой блик / Golden shine controls](screenshots/12-animation-shine.png) · [Окно анимации: переворот / Flip controls](screenshots/13-animation-flip.png)
 
 ### Английский интерфейс / English interface
 
